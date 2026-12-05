@@ -1,0 +1,6 @@
+{
+  "name": "MailGuard — Email Spam Detection System",
+  "description": "Professional cybersecurity email spam detection system powered by NLP and ML classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
